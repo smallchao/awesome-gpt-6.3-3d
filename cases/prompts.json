@@ -1,0 +1,1043 @@
+{
+  "model": "gpt-6.3-astra",
+  "release_date": "2026-12-11",
+  "repository": "https://github.com/smallchao/awesome-gpt-6.3-3d",
+  "updated_at": "2026-12-11",
+  "total_cases": 54,
+  "categories": 9,
+  "cases": [
+    {
+      "id": "g63-01",
+      "category": "Blender Python (bpy) & Self-Correcting Render Loops",
+      "category_cn": "Blender Python (`bpy`) 与视觉自检渲染闭环",
+      "title": "Procedural Brutalist Glass-and-Timber Japanese Pavilion",
+      "title_cn": "程序化日式粗野主义玻璃木构庭院亭台",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "engine": "Blender 4.3 bpy + Cycles"
+      },
+      "prompt": "Write a self-contained Blender 4.x Python (bpy) script that builds a Japanese brutalist glass-and-timber courtyard pavilion over a reflecting koi pond. Include procedural cedar eave rafters, recessed architectural glass curtain walls, Principled BSDF materials, a golden-hour sun lamp, and Cycles camera framing. Render a test PNG and adjust camera height if any column clips the roof slab.",
+      "tags": [
+        "blender",
+        "bpy",
+        "architecture",
+        "cycles"
+      ],
+      "preview": "assets/cases/01-blender-procedural-city.jpg",
+      "script": "examples/blender_procedural_pavilion.py"
+    },
+    {
+      "id": "g63-02",
+      "category": "Blender Python (bpy) & Self-Correcting Render Loops",
+      "category_cn": "Blender Python (`bpy`) 与视觉自检渲染闭环",
+      "title": "Persistent Mode Render-Inspect-Fix 3D Studio Loop",
+      "title_cn": "Persistent Mode 渲染-视觉审查-自动修模闭环 Agent",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "mode": "Persistent Mode",
+        "engine": "Blender CLI + Vision Loop"
+      },
+      "prompt": "Act as an autonomous 3D look-dev artist in Persistent Mode. Step 1: Generate a bpy script for a mid-century espresso machine on a marble counter. Step 2: Render 4 views (front, 3/4, top, close-up) via `blender --background`. Step 3: Visually inspect each render for floating parts, inverted normals, or harsh shadows. Step 4: Patch the script and re-render until proportions, bevels, and brushed-steel reflections pass inspection.",
+      "tags": [
+        "persistent-mode",
+        "agent-loop",
+        "blender",
+        "look-dev"
+      ]
+    },
+    {
+      "id": "g63-03",
+      "category": "Blender Python (bpy) & Self-Correcting Render Loops",
+      "category_cn": "Blender Python (`bpy`) 与视觉自检渲染闭环",
+      "title": "Procedural Cyberpunk Neon Alleyway Generator",
+      "title_cn": "程序化赛博朋克霓虹雨夜街巷生成器",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "max",
+        "engine": "Blender 4.3 bpy"
+      },
+      "prompt": "Create a parameterized Blender bpy generator for a rainy cyberpunk alleyway. Expose variables for alley_length, building_floors, neon_sign_count, and puddle_roughness. Procedurally place AC units, hanging power cables via Bezier curves, emissive Kanji signboards, wet asphalt roughness noise maps, and volumetric fog.",
+      "tags": [
+        "cyberpunk",
+        "procedural-city",
+        "blender",
+        "volumetrics"
+      ]
+    },
+    {
+      "id": "g63-04",
+      "category": "Blender Python (bpy) & Self-Correcting Render Loops",
+      "category_cn": "Blender Python (`bpy`) 与视觉自检渲染闭环",
+      "title": "Automated 3-Point Studio Product Turntable & Rig",
+      "title_cn": "自动化三点棚拍灯光与 360° 旋转展示动画",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "medium",
+        "engine": "Blender 4.3 bpy"
+      },
+      "prompt": "Write a reusable Blender Python script that imports any GLB/OBJ mesh, centers its bounding box on a seamless studio cyclorama, sets up physically calibrated 3-point softbox area lights, and keyframes a smooth 240-frame 360-degree camera orbit with depth-of-field locked to the object centroid.",
+      "tags": [
+        "turntable",
+        "studio-lighting",
+        "automation",
+        "blender"
+      ]
+    },
+    {
+      "id": "g63-05",
+      "category": "Blender Python (bpy) & Self-Correcting Render Loops",
+      "category_cn": "Blender Python (`bpy`) 与视觉自检渲染闭环",
+      "title": "Auto-Rigged Mechanical Articulated Robot Arm",
+      "title_cn": "带 IK 反向动力学骨骼的六轴工业机械臂",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "engine": "Blender 4.3 bpy + IK Rig"
+      },
+      "prompt": "Generate a Blender bpy script that models a 6-DOF industrial robotic arm with chamfered servo housings, hydraulic pistons, and cable routing, then automatically creates an Armature with IK constraints, rotation limits per joint, and a pick-and-place animation cycle.",
+      "tags": [
+        "rigging",
+        "ik-armature",
+        "robotics",
+        "animation"
+      ]
+    },
+    {
+      "id": "g63-06",
+      "category": "Blender Python (bpy) & Self-Correcting Render Loops",
+      "category_cn": "Blender Python (`bpy`) 与视觉自检渲染闭环",
+      "title": "Procedural Spiral Gothic Cathedral Vaulting",
+      "title_cn": "参数化哥特式肋拱大教堂穹顶生成",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "max",
+        "engine": "Blender 4.3 bmesh"
+      },
+      "prompt": "Using Blender's `bmesh` API, procedurally construct a Gothic cathedral nave bay with pointed rib vaults, clustered limestone columns, stained-glass rose window mullions, and volumetric god-rays streaming through colored glass shaders.",
+      "tags": [
+        "bmesh",
+        "gothic",
+        "procedural-mesh",
+        "blender"
+      ]
+    },
+    {
+      "id": "g63-07",
+      "category": "Interactive Three.js / WebGL & Custom GLSL Shaders",
+      "category_cn": "交互式 Three.js / WebGL 与自定义着色器",
+      "title": "Interactive Orbital Space Station + Fresnel Planet",
+      "title_cn": "交互式太空轨道空间站 + 大气菲涅尔着色器",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "max",
+        "engine": "Three.js r170 + GLSL"
+      },
+      "prompt": "Build a self-contained single-file Three.js WebGL2 interactive scene featuring a rotating torus orbital space station with solar arrays, a starfield, OrbitControls, ACESFilmic tone mapping, and a planet wrapped in a custom GLSL additive Fresnel atmospheric scattering shader.",
+      "tags": [
+        "threejs",
+        "webgl",
+        "glsl",
+        "interactive"
+      ],
+      "preview": "assets/cases/02-threejs-interactive-world.jpg",
+      "script": "examples/threejs_orbital_station.html"
+    },
+    {
+      "id": "g63-08",
+      "category": "Interactive Three.js / WebGL & Custom GLSL Shaders",
+      "category_cn": "交互式 Three.js / WebGL 与自定义着色器",
+      "title": "Interactive 3D Car Configurator with Real-Time Paint & HDRI",
+      "title_cn": "网页版 3D 汽车实时换漆与车门交互配置器",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "engine": "Three.js + PBR Clearcoat"
+      },
+      "prompt": "Create a Three.js interactive vehicle configurator using `MeshPhysicalMaterial` with clearcoat, metallic flake normal maps, procedural studio PMREM environment lighting, smooth camera preset transitions (Exterior, Interior, Wheel Close-up), and a sleek glassmorphic UI panel for live paint & rim customization.",
+      "tags": [
+        "configurator",
+        "pbr",
+        "clearcoat",
+        "threejs"
+      ]
+    },
+    {
+      "id": "g63-09",
+      "category": "Interactive Three.js / WebGL & Custom GLSL Shaders",
+      "category_cn": "交互式 Three.js / WebGL 与自定义着色器",
+      "title": "Real-Time Gerstner Wave Ocean & Floating Buoy Physics",
+      "title_cn": "实时 Gerstner 海浪着色器与浮标物理模拟",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "max",
+        "engine": "Three.js + Custom Vertex GLSL"
+      },
+      "prompt": "Implement a real-time ocean simulation in Three.js using 4-octave Gerstner wave displacement in a custom GLSL vertex shader, foam crest masking, sun specular glints, and CPU-synchronized wave height sampling so a 3D lighthouse buoy bobs and tilts physically with the swells.",
+      "tags": [
+        "ocean-shader",
+        "gerstner-waves",
+        "physics",
+        "glsl"
+      ]
+    },
+    {
+      "id": "g63-10",
+      "category": "Interactive Three.js / WebGL & Custom GLSL Shaders",
+      "category_cn": "交互式 Three.js / WebGL 与自定义着色器",
+      "title": "WebGL Instanced 100,000-Blade Wind-Swept Grass Meadow",
+      "title_cn": "WebGL 十万级 InstancedMesh 风吹草地交互场景",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "engine": "Three.js InstancedMesh"
+      },
+      "prompt": "Build a 60fps Three.js rolling hill meadow rendering 100,000 curved grass blades via `InstancedMesh` and custom vertex shader wind curl-noise. Add interactive mouse-raycast grass parting so blades bend smoothly away from the cursor with subtle subsurface scattering.",
+      "tags": [
+        "instancing",
+        "foliage",
+        "performance",
+        "threejs"
+      ]
+    },
+    {
+      "id": "g63-11",
+      "category": "Interactive Three.js / WebGL & Custom GLSL Shaders",
+      "category_cn": "交互式 Three.js / WebGL 与自定义着色器",
+      "title": "Interactive 3D Solar System & Keplerian Orbit Simulator",
+      "title_cn": "交互式 3D 太阳系与开普勒轨道动力学模拟器",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "engine": "Three.js + CSS2DRenderer"
+      },
+      "prompt": "Create an accurate interactive 3D solar system in Three.js with elliptical Keplerian orbits, axial tilts, procedural Saturn ring alpha texture, clickable planet focus transitions, time-dilation slider, and floating HTML telemetry labels.",
+      "tags": [
+        "astronomy",
+        "simulation",
+        "education",
+        "threejs"
+      ]
+    },
+    {
+      "id": "g63-12",
+      "category": "Interactive Three.js / WebGL & Custom GLSL Shaders",
+      "category_cn": "交互式 Three.js / WebGL 与自定义着色器",
+      "title": "Audio-Reactive 3D Particle Nebulae & Bloom Post-Processing",
+      "title_cn": "音频驱动 3D 粒子星云与 UnrealBloom 泛光",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "engine": "Three.js + Web Audio API"
+      },
+      "prompt": "Build a Three.js GPU curl-noise particle nebula (50,000 points) driven by Web Audio API FFT frequency bands (bass pulse, mid swirl, treble shimmer) with `EffectComposer` + `UnrealBloomPass` and a fallback synthesized ambient oscillator so it works immediately without external MP3s.",
+      "tags": [
+        "audio-reactive",
+        "particles",
+        "bloom",
+        "webgl"
+      ]
+    },
+    {
+      "id": "g63-13",
+      "category": "Parametric CAD (OpenSCAD / CadQuery / STEP)",
+      "category_cn": "参数化工业 CAD（OpenSCAD / CadQuery / STEP）",
+      "title": "Parametric Planetary Gearbox Assembly (OpenSCAD)",
+      "title_cn": "参数化行星齿轮减速箱装配体（OpenSCAD）",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "max",
+        "engine": "OpenSCAD / STEP"
+      },
+      "prompt": "Write a fully parametric OpenSCAD model of a 3-planet planetary gearbox where sun_teeth, planet_teeth, module_m, gear_height, and 3D-printing radial clearance are configurable top-level variables. Enforce the geometric meshing constraint `ring_teeth = sun_teeth + 2 * planet_teeth` and output separated printable STLs.",
+      "tags": [
+        "openscad",
+        "planetary-gear",
+        "parametric-cad",
+        "mechanical"
+      ],
+      "preview": "assets/cases/03-cad-mechanical-assembly.jpg",
+      "script": "examples/parametric_gearbox.scad"
+    },
+    {
+      "id": "g63-14",
+      "category": "Parametric CAD (OpenSCAD / CadQuery / STEP)",
+      "category_cn": "参数化工业 CAD（OpenSCAD / CadQuery / STEP）",
+      "title": "CadQuery Compliant Mechanism Print-in-Place Gripper",
+      "title_cn": "CadQuery 柔性机构一体打印机械抓手",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "max",
+        "engine": "CadQuery Python"
+      },
+      "prompt": "Design a monolithic compliant-mechanism pincer gripper in CadQuery Python with living-hinge flexures (1.2mm thickness, 6mm fillet reliefs) engineered for PETG 3D printing. Include parametric jaw opening angle and export both STEP and high-res STL.",
+      "tags": [
+        "cadquery",
+        "compliant-mechanism",
+        "robotics",
+        "step"
+      ]
+    },
+    {
+      "id": "g63-15",
+      "category": "Parametric CAD (OpenSCAD / CadQuery / STEP)",
+      "category_cn": "参数化工业 CAD（OpenSCAD / CadQuery / STEP）",
+      "title": "Parametric Ergonomic Split Mechanical Keyboard Case",
+      "title_cn": "参数化人体工学分体机械键盘 CNC 外壳",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "max",
+        "engine": "CadQuery Python"
+      },
+      "prompt": "Generate a CadQuery script for a 5-degree tented split 60% mechanical keyboard aluminum case with 14mm x 14mm MX switch plate cutouts, USB-C daughterboard cavity, M2.5 brass heat-set insert bosses, and recessed silicone feet pockets.",
+      "tags": [
+        "keyboard",
+        "cnc",
+        "cadquery",
+        "industrial-design"
+      ]
+    },
+    {
+      "id": "g63-16",
+      "category": "Parametric CAD (OpenSCAD / CadQuery / STEP)",
+      "category_cn": "参数化工业 CAD（OpenSCAD / CadQuery / STEP）",
+      "title": "Helical Turbocharger Impeller Blade Geometry",
+      "title_cn": "螺旋离心涡轮叶轮流体力学曲面建模",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "ultra",
+        "engine": "CadQuery Loft / Sweep"
+      },
+      "prompt": "Using CadQuery multi-section lofted splines, model a 9-blade curved centrifugal compressor impeller with hub fillet transitions, balanced shaft keyway bore, and parametric inlet/outlet blade twist angles, exporting a watertight STEP solid.",
+      "tags": [
+        "aerospace",
+        "impeller",
+        "loft-surface",
+        "cadquery"
+      ]
+    },
+    {
+      "id": "g63-17",
+      "category": "Parametric CAD (OpenSCAD / CadQuery / STEP)",
+      "category_cn": "参数化工业 CAD（OpenSCAD / CadQuery / STEP）",
+      "title": "Modular Gridfinity Desk Organizer System Generator",
+      "title_cn": "参数化 Gridfinity 桌面模块化收纳盒生成器",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "engine": "OpenSCAD"
+      },
+      "prompt": "Build an OpenSCAD Gridfinity-compatible modular bin generator supporting arbitrary X*Y grid units (42mm pitch), stacking lip profile, 6x2mm neodymium magnet pockets, optional finger-scoop front wall, and custom internal divider compartments.",
+      "tags": [
+        "gridfinity",
+        "openscad",
+        "3d-printing",
+        "modular"
+      ]
+    },
+    {
+      "id": "g63-18",
+      "category": "Parametric CAD (OpenSCAD / CadQuery / STEP)",
+      "category_cn": "参数化工业 CAD（OpenSCAD / CadQuery / STEP）",
+      "title": "Parametric Cycloidal Drive Reducer (Zero-Backlash)",
+      "title_cn": "零背隙摆线针轮减速器参数化建模",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "ultra",
+        "engine": "CadQuery Python"
+      },
+      "prompt": "Write a CadQuery Python script that computes the exact epitrochoid profile for an N:1 cycloidal disk reducer with eccentric cam, outer ring pins, and output roller holes, parameterized by reduction_ratio, pin_circle_radius, and eccentricity.",
+      "tags": [
+        "cycloidal-drive",
+        "robotics",
+        "math-cad",
+        "cadquery"
+      ]
+    },
+    {
+      "id": "g63-19",
+      "category": "Architecture, Interiors & Isometric 3D Dioramas",
+      "category_cn": "建筑空间、室内设计与等距 3D 微缩景观",
+      "title": "Sunset Tokyo Rooftop Garden Café & Elevated Train Diorama",
+      "title_cn": "日落东京屋顶花园咖啡馆与高架电车微缩 3D 景观",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "engine": "Blender 4.3 bpy + Cycles"
+      },
+      "prompt": "Create a Blender bpy script for a 10m x 10m floating isometric architectural diorama of a Tokyo rooftop garden café beside a miniature elevated commuter rail viaduct. Include procedural wooden pergola, warm emissive paper lanterns, cherry blossom tree instancing, a sleek commuter train car on rails, and golden sunset lighting.",
+      "tags": [
+        "diorama",
+        "isometric",
+        "tokyo",
+        "blender"
+      ],
+      "preview": "assets/cases/04-voxel-isometric-diorama.jpg"
+    },
+    {
+      "id": "g63-20",
+      "category": "Architecture, Interiors & Isometric 3D Dioramas",
+      "category_cn": "建筑空间、室内设计与等距 3D 微缩景观",
+      "title": "Parametric Twisting Skyscraper Facade (Zaha-Style)",
+      "title_cn": "参数化扭转流线型摩天大楼表皮生成",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "max",
+        "engine": "Blender bpy / Rhino Python"
+      },
+      "prompt": "Generate a parametric 45-story twisting skyscraper in Blender Python where each floor plate rotates by 2.5 degrees and tapers subtly along a sine curve. Automatically generate structural diagrid exoskeleton mullions, recessed curtain glazing, and sky-garden setback terraces every 12 floors.",
+      "tags": [
+        "parametric-architecture",
+        "skyscraper",
+        "diagrid",
+        "bim"
+      ]
+    },
+    {
+      "id": "g63-21",
+      "category": "Architecture, Interiors & Isometric 3D Dioramas",
+      "category_cn": "建筑空间、室内设计与等距 3D 微缩景观",
+      "title": "2D Floorplan JSON -> Full 3D Walkable Apartment",
+      "title_cn": "2D 户型图 JSON 一键升维 3D 可漫游公寓",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "engine": "Three.js / Blender bpy"
+      },
+      "prompt": "Write a Python pipeline that parses a 2D architectural floorplan JSON (wall segments, door swings, window sills, room labels) and extrudes a clean 3D apartment model with baseboards, mitered wall corners, recessed window glazing, ceiling coves, and first-person WASD walkthrough export to GLB.",
+      "tags": [
+        "floorplan-to-3d",
+        "archviz",
+        "glb",
+        "automation"
+      ]
+    },
+    {
+      "id": "g63-22",
+      "category": "Architecture, Interiors & Isometric 3D Dioramas",
+      "category_cn": "建筑空间、室内设计与等距 3D 微缩景观",
+      "title": "Geodesic Dome Botanical Conservatory Structure",
+      "title_cn": "测地线穹顶植物温室钢结构与玻璃幕墙",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "engine": "Blender bmesh"
+      },
+      "prompt": "Procedurally construct a Frequency-4 icosahedral geodesic dome conservatory using Blender `bmesh`. Separate triangular aluminum strut frames, hexagonal node connectors, low-iron glass panels, and raised stone planter beds inside.",
+      "tags": [
+        "geodesic-dome",
+        "structural-engineering",
+        "bmesh"
+      ]
+    },
+    {
+      "id": "g63-23",
+      "category": "Architecture, Interiors & Isometric 3D Dioramas",
+      "category_cn": "建筑空间、室内设计与等距 3D 微缩景观",
+      "title": "Scandinavian Timber Cabin Interior Daylight Study",
+      "title_cn": "北欧原木小屋室内自然光影与软装建模",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "engine": "Blender Cycles"
+      },
+      "prompt": "Build a minimalist Nordic A-frame timber cabin interior in Blender bpy featuring exposed Douglas-fir rafters, a suspended black steel fireplace, panoramic gable glass wall, procedural woven wool rug, and physical Nishita sky daylighting at 16:30 winter latitude.",
+      "tags": [
+        "interior-design",
+        "nishita-sky",
+        "cycles",
+        "archviz"
+      ]
+    },
+    {
+      "id": "g63-24",
+      "category": "Architecture, Interiors & Isometric 3D Dioramas",
+      "category_cn": "建筑空间、室内设计与等距 3D 微缩景观",
+      "title": "Procedural Mediterranean Hilltop Village Blockout",
+      "title_cn": "程序化地中海山城白墙蓝顶村落地形生成",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "max",
+        "engine": "Blender bpy + Terrain Noise"
+      },
+      "prompt": "Generate a procedural Santorini-inspired coastal hillside village in Blender: sculpt a terraced cliff terrain mesh, scatter whitewashed cubic dwellings aligned to slope contours without overlapping, add cobalt domed chapels, winding stone staircases, and ocean horizon plane.",
+      "tags": [
+        "urban-generation",
+        "terrain",
+        "procedural",
+        "blender"
+      ]
+    },
+    {
+      "id": "g63-25",
+      "category": "Procedural Materials, Geometry Nodes & Raymarched Art",
+      "category_cn": "程序化材质、几何节点与光线步进 3D 艺术",
+      "title": "Iridescent Liquid-Glass Möbius Fractal 3D Sculpture",
+      "title_cn": "虹彩液态玻璃莫比乌斯分形 3D 雕塑",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "max",
+        "engine": "GLSL Raymarching / Blender"
+      },
+      "prompt": "Write a WebGL2 fragment shader + Three.js wrapper that raymarches a twisted iridescent Möbius fractal sculpture using smooth-minimum SDF blending, chromatic dispersion glass refraction, Fresnel emerald-violet rim glow, and interactive camera orbit.",
+      "tags": [
+        "raymarching",
+        "sdf",
+        "glsl",
+        "generative-art"
+      ],
+      "preview": "assets/cases/05-glsl-shader-sculpt.jpg"
+    },
+    {
+      "id": "g63-26",
+      "category": "Procedural Materials, Geometry Nodes & Raymarched Art",
+      "category_cn": "程序化材质、几何节点与光线步进 3D 艺术",
+      "title": "Blender Geometry Nodes Procedural Ivy & Vine Growth",
+      "title_cn": "Blender 几何节点程序化藤蔓攀爬系统",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "max",
+        "engine": "Blender 4.3 Geometry Nodes"
+      },
+      "prompt": "Write a bpy script that constructs a complete Geometry Nodes modifier tree causing procedural ivy vines to crawl across any target mesh surface via shortest-edge paths, tapering stem radius from root to tip and instancing randomized heart-shaped leaves aligned to surface normals.",
+      "tags": [
+        "geometry-nodes",
+        "procedural-foliage",
+        "blender"
+      ]
+    },
+    {
+      "id": "g63-27",
+      "category": "Procedural Materials, Geometry Nodes & Raymarched Art",
+      "category_cn": "程序化材质、几何节点与光线步进 3D 艺术",
+      "title": "Procedural Damascus Steel & Brushed Titanium Shader Node Tree",
+      "title_cn": "零贴图程序化大马士革钢与拉丝钛合金材质节点",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "engine": "Blender Shader Nodes"
+      },
+      "prompt": "Generate a Blender Python script building a 100% procedural Cycles Shader Node group for etched Damascus steel: layer distorted Wave + Musgrave textures into metallic roughness, bump micro-relief, and subtle anisotropic highlights with exposed `Wave_Scale` and `Etch_Depth` inputs.",
+      "tags": [
+        "shader-nodes",
+        "procedural-pbr",
+        "materials",
+        "blender"
+      ]
+    },
+    {
+      "id": "g63-28",
+      "category": "Procedural Materials, Geometry Nodes & Raymarched Art",
+      "category_cn": "程序化材质、几何节点与光线步进 3D 艺术",
+      "title": "Voronoi Shatter & Rigid-Body Destruction Simulation",
+      "title_cn": "Voronoi 泰森多边形破碎与刚体坍塌物理模拟",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "engine": "Blender bpy + Rigid Body"
+      },
+      "prompt": "Write a Blender bpy script that fractures a marble statue pedestal into 60 Voronoi shards with distinct rough interior fracture material, assigns Rigid Body physics with mass proportional to shard volume, and launches a high-velocity steel sphere to trigger slow-motion destruction.",
+      "tags": [
+        "destruction",
+        "voronoi",
+        "rigid-body",
+        "vfx"
+      ]
+    },
+    {
+      "id": "g63-29",
+      "category": "Procedural Materials, Geometry Nodes & Raymarched Art",
+      "category_cn": "程序化材质、几何节点与光线步进 3D 艺术",
+      "title": "Mathematical Minimal Surface (Gyroid & Klein Bottle) Mesh",
+      "title_cn": "数学极小曲面（Gyroid 与克莱因瓶）网格生成",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "max",
+        "engine": "Python Marching Cubes / Blender"
+      },
+      "prompt": "Generate a Python script using marching cubes (`scikit-image` or Blender `bmesh`) to create a watertight, manifold Gyroid triply-periodic minimal surface cube (`sin(x)cos(y) + sin(y)cos(z) + sin(z)cos(x) = 0`) with configurable wall thickness for resin 3D printing.",
+      "tags": [
+        "gyroid",
+        "minimal-surface",
+        "marching-cubes",
+        "math-art"
+      ]
+    },
+    {
+      "id": "g63-30",
+      "category": "Procedural Materials, Geometry Nodes & Raymarched Art",
+      "category_cn": "程序化材质、几何节点与光线步进 3D 艺术",
+      "title": "Procedural Volumetric Cloudscape & God-Ray Atmosphere",
+      "title_cn": "程序化体积云海与丁达尔光束大气渲染",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "engine": "Blender Cycles Volume"
+      },
+      "prompt": "Create a Blender Python setup for a realistic sunset cumulus cloudscape using 3D Worley + Perlin noise driving a `Principled Volume` shader with forward Henyey-Greenstein scattering anisotropy (0.65) and multi-bounce Cycles volume settings.",
+      "tags": [
+        "volumetric-clouds",
+        "atmosphere",
+        "cycles",
+        "shader"
+      ]
+    },
+    {
+      "id": "g63-31",
+      "category": "Hardware, PCB Enclosures & 3D-to-2D Engineering",
+      "category_cn": "硬件结构、PCB 外壳与 3D 转 2D 工程图纸",
+      "title": "Parametric PCB Electronics Enclosure with Standoffs & USB-C",
+      "title_cn": "带 M3 铜柱与 USB-C 开孔的参数化 PCB 外壳",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "max",
+        "engine": "CadQuery Python + STEP"
+      },
+      "prompt": "Write a CadQuery Python script that generates a sleek filleted electronics enclosure for a 80x48mm PCB, including 4 internal M3 mounting standoffs, a precision USB-C front slot aligned to PCB top height + 3mm, snap-fit lid lip, and STEP + STL export.",
+      "tags": [
+        "pcb-enclosure",
+        "cadquery",
+        "hardware",
+        "step"
+      ],
+      "preview": "assets/cases/06-pcb-enclosure-engineering.jpg",
+      "script": "examples/cadquery_enclosure.py"
+    },
+    {
+      "id": "g63-32",
+      "category": "Hardware, PCB Enclosures & 3D-to-2D Engineering",
+      "category_cn": "硬件结构、PCB 外壳与 3D 转 2D 工程图纸",
+      "title": "3D STEP Assembly -> 2D Orthographic Technical Drawing (DXF/SVG)",
+      "title_cn": "3D STEP 模型自动生成 2D 正交工程三视图（DXF/SVG）",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "max",
+        "engine": "CadQuery / ezdxf"
+      },
+      "prompt": "Build a Python utility that loads any 3D STEP mechanical part, projects Front, Top, Right, and Isometric hidden-line views onto an ISO A3 title-block sheet, computes overall bounding dimensions + hole diameters, and exports a clean 2D engineering drawing in SVG and DXF.",
+      "tags": [
+        "3d-to-2d",
+        "technical-drawing",
+        "dxf",
+        "engineering"
+      ]
+    },
+    {
+      "id": "g63-33",
+      "category": "Hardware, PCB Enclosures & 3D-to-2D Engineering",
+      "category_cn": "硬件结构、PCB 外壳与 3D 转 2D 工程图纸",
+      "title": "Extruded Aluminum Heatsink Fin Array Thermal Optimization",
+      "title_cn": "挤压铝散热片鳍片阵列与风道参数化建模",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "engine": "CadQuery Python"
+      },
+      "prompt": "Model a parametric CNC/extruded aluminum heatsink in CadQuery for a 40x40mm SoC package: optimize fin count, fin pitch, and baseplate thickness for natural convection, add M3 spring-screw mounting ears, and report total surface area in cm².",
+      "tags": [
+        "heatsink",
+        "thermal",
+        "cnc",
+        "hardware-engineering"
+      ]
+    },
+    {
+      "id": "g63-34",
+      "category": "Hardware, PCB Enclosures & 3D-to-2D Engineering",
+      "category_cn": "硬件结构、PCB 外壳与 3D 转 2D 工程图纸",
+      "title": "KiCad PCB Board Outline + Component Keep-Out 3D Validator",
+      "title_cn": "KiCad PCB 板框与外壳 3D 干涉碰撞检查脚本",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "max",
+        "engine": "Python + trimesh"
+      },
+      "prompt": "Write a Python script using `trimesh` that loads a PCB 3D STEP/STL export and a custom enclosure shell, performs boolean collision detection to flag any tall capacitors or headers violating a 1.5mm vertical clearance margin, and outputs an annotated collision report.",
+      "tags": [
+        "pcb",
+        "clearance-check",
+        "trimesh",
+        "dfm"
+      ]
+    },
+    {
+      "id": "g63-35",
+      "category": "Hardware, PCB Enclosures & 3D-to-2D Engineering",
+      "category_cn": "硬件结构、PCB 外壳与 3D 转 2D 工程图纸",
+      "title": "Snap-Fit Handheld IoT Sensor Shell with Acoustic Grille",
+      "title_cn": "带声学蜂窝网孔的卡扣式手持 IoT 设备外壳",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "max",
+        "engine": "CadQuery Python"
+      },
+      "prompt": "Design a two-part ergonomic pebble-shaped handheld IoT air-quality monitor shell in CadQuery with cantilever snap-fit hooks, OLED display window recess, hex-pattern intake ventilation grille, and internal LiPo battery retention ribs.",
+      "tags": [
+        "iot",
+        "snap-fit",
+        "industrial-design",
+        "cadquery"
+      ]
+    },
+    {
+      "id": "g63-36",
+      "category": "Hardware, PCB Enclosures & 3D-to-2D Engineering",
+      "category_cn": "硬件结构、PCB 外壳与 3D 转 2D 工程图纸",
+      "title": "Parametric Drone Quadcopter Carbon-Fiber Frame Plate",
+      "title_cn": "5 寸穿越机碳纤维机架与电机孔位参数化建模",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "engine": "CadQuery / DXF"
+      },
+      "prompt": "Generate a 5-inch FPV quadcopter X-frame bottom plate in CadQuery with weight-reducing truss pockets, standard 30.5x30.5mm flight-controller stack holes, 16x16mm brushless motor mounts, and 2D DXF export ready for CNC carbon-fiber cutting.",
+      "tags": [
+        "drone",
+        "carbon-fiber",
+        "cnc",
+        "dxf"
+      ]
+    },
+    {
+      "id": "g63-37",
+      "category": "Game Engines (Unity C# / Godot GDScript / Unreal)",
+      "category_cn": "游戏引擎程序化 3D（Unity / Godot / Unreal）",
+      "title": "Godot 4 Wave Function Collapse 3D Modular Dungeon",
+      "title_cn": "Godot 4 波函数坍缩（WFC）3D 模块化地下城",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "max",
+        "engine": "Godot 4 GDScript + GridMap"
+      },
+      "prompt": "Implement a 3D Wave Function Collapse (WFC) dungeon generator in Godot 4 GDScript using a `GridMap` of modular corridor, corner, T-junction, and vaulted-room tiles with socket adjacency rules, automatic torchlight spawning, and navigation mesh baking.",
+      "tags": [
+        "godot4",
+        "wfc",
+        "procedural-dungeon",
+        "game-dev"
+      ]
+    },
+    {
+      "id": "g63-38",
+      "category": "Game Engines (Unity C# / Godot GDScript / Unreal)",
+      "category_cn": "游戏引擎程序化 3D（Unity / Godot / Unreal）",
+      "title": "Unity C# Runtime Low-Poly Island Terrain & Biome Generator",
+      "title_cn": "Unity C# 运行时低多边形岛屿地形与生态生成",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "engine": "Unity C# Mesh API"
+      },
+      "prompt": "Write a Unity C# `MonoBehaviour` that procedurally builds a flat-shaded low-poly archipelago mesh using radial falloff + fBm Simplex noise, assigns vertex colors by elevation (sand, grass, cliff rock, snow peak), generates a MeshCollider, and scatters pine trees.",
+      "tags": [
+        "unity",
+        "csharp",
+        "terrain-generation",
+        "low-poly"
+      ]
+    },
+    {
+      "id": "g63-39",
+      "category": "Game Engines (Unity C# / Godot GDScript / Unreal)",
+      "category_cn": "游戏引擎程序化 3D（Unity / Godot / Unreal）",
+      "title": "Procedural 3D Space-Ship Hull Kitbasher (Godot / Three.js)",
+      "title_cn": "程序化科幻战舰舰体 Kitbash 拼接生成器",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "engine": "Blender bpy -> GLB"
+      },
+      "prompt": "Create a seed-based sci-fi starship generator in Blender Python that mirrors procedural fuselage extrusions, wing pylons, engine thruster bells, greeble panel plates, and cockpit canopies along the X-axis, exporting game-ready UV-unwrapped GLB assets.",
+      "tags": [
+        "spaceship",
+        "kitbash",
+        "procedural-assets",
+        "glb"
+      ]
+    },
+    {
+      "id": "g63-40",
+      "category": "Game Engines (Unity C# / Godot GDScript / Unreal)",
+      "category_cn": "游戏引擎程序化 3D（Unity / Godot / Unreal）",
+      "title": "Unity Stylized Toon Water & Shoreline Foam HLSL Shader",
+      "title_cn": "Unity 风格化卡通水面与岸边泡沫 HLSL 着色器",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "engine": "Unity URP HLSL"
+      },
+      "prompt": "Write a clean Unity URP HLSL shader for stylized Zelda/Wind-Waker water featuring depth-buffer shoreline foam intersection, scrolling Voronoi surface caustics, shallow-to-deep color gradient, and vertex wave bobbing.",
+      "tags": [
+        "hlsl",
+        "urp",
+        "toon-water",
+        "unity"
+      ]
+    },
+    {
+      "id": "g63-41",
+      "category": "Game Engines (Unity C# / Godot GDScript / Unreal)",
+      "category_cn": "游戏引擎程序化 3D（Unity / Godot / Unreal）",
+      "title": "Godot 4 Real-Time Voxel Chunk World with Greedy Meshing",
+      "title_cn": "Godot 4 贪心网格合并（Greedy Meshing）体素世界",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "max",
+        "engine": "Godot 4 C# / GDScript"
+      },
+      "prompt": "Implement a 16x16x16 voxel chunk renderer in Godot 4 using `SurfaceTool` and Greedy Meshing to merge coplanar adjacent faces, dramatically cutting vertex count while supporting live click-to-dig and block-placement collision updates.",
+      "tags": [
+        "voxel",
+        "greedy-meshing",
+        "godot4",
+        "optimization"
+      ]
+    },
+    {
+      "id": "g63-42",
+      "category": "Game Engines (Unity C# / Godot GDScript / Unreal)",
+      "category_cn": "游戏引擎程序化 3D（Unity / Godot / Unreal）",
+      "title": "Unreal Engine 5 Python Automated LOD & Nanite Asset Pipeline",
+      "title_cn": "Unreal Engine 5 Python 批量资产导入与 LOD 自动化管线",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "engine": "UE5 Python API"
+      },
+      "prompt": "Write an Unreal Engine 5 Editor Python script that batch-imports FBX/GLB 3D props from a watch folder, enables Nanite where triangle count > 10k, assigns master PBR material instances by naming convention, generates convex collision hulls, and saves organized content folders.",
+      "tags": [
+        "unreal-engine",
+        "ue5",
+        "nanite",
+        "pipeline"
+      ]
+    },
+    {
+      "id": "g63-43",
+      "category": "Spatial Reasoning: Video / Photo -> 3D Scene",
+      "category_cn": "多模态空间推理：视频 / 照片还原 3D 场景",
+      "title": "Room Walkthrough Video -> Editable 3D Blender Layout",
+      "title_cn": "实拍房间漫游视频 -> 可编辑 Blender 3D 空间布局",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "tool": "video_read",
+        "engine": "Blender 4.3 bpy"
+      },
+      "prompt": "Use `video_read` to inspect this 20-second smartphone room walkthrough video. Estimate room dimensions, window/door positions, furniture bounding boxes, and dominant material colors, then output a clean Blender Python script that reconstructs the 3D room layout accurately to scale.",
+      "tags": [
+        "video_read",
+        "spatial-reasoning",
+        "room-scan",
+        "blender"
+      ]
+    },
+    {
+      "id": "g63-44",
+      "category": "Spatial Reasoning: Video / Photo -> 3D Scene",
+      "category_cn": "多模态空间推理：视频 / 照片还原 3D 场景",
+      "title": "Product Reference Photo -> Parametric 3D CAD Replica",
+      "title_cn": "单张工业产品实拍图 -> 参数化 3D CAD 复刻",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "max",
+        "engine": "CadQuery Python"
+      },
+      "prompt": "Analyze the attached front and side photos of this minimalist desk lamp. Infer exact proportional ratios, base diameter, gooseneck bend radius, and lampshade frustum angle, then write a parametric CadQuery script recreating the lamp ready for rendering or prototyping.",
+      "tags": [
+        "photo-to-cad",
+        "reverse-engineering",
+        "cadquery"
+      ]
+    },
+    {
+      "id": "g63-45",
+      "category": "Spatial Reasoning: Video / Photo -> 3D Scene",
+      "category_cn": "多模态空间推理：视频 / 照片还原 3D 场景",
+      "title": "Hand-Drawn Architectural Sketch -> 3D Massing Model",
+      "title_cn": "建筑师手绘草图 -> 3D 体块与日照分析模型",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "engine": "Blender bpy"
+      },
+      "prompt": "Interpret this hand-drawn napkin perspective sketch of a hillside café. Reconstruct its 3D architectural massing in Blender bpy with terraced decks, cantilevered roof overhangs, glazing bays, and render 3 sun-angle shadow studies (9 AM, 12 PM, 4 PM).",
+      "tags": [
+        "sketch-to-3d",
+        "architecture",
+        "massing",
+        "blender"
+      ]
+    },
+    {
+      "id": "g63-46",
+      "category": "Spatial Reasoning: Video / Photo -> 3D Scene",
+      "category_cn": "多模态空间推理：视频 / 照片还原 3D 场景",
+      "title": "Video Motion Clip -> 3D Camera Path & Keyframe Export",
+      "title_cn": "实拍运镜视频 -> 3D 虚拟摄像机轨迹还原",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "tool": "video_read",
+        "engine": "Blender / Three.js"
+      },
+      "prompt": "Inspect this cinematic drone fly-through video with `video_read`, estimate the camera's focal length, arc trajectory, pitch easing, and speed ramp, and export a matching Three.js `CatmullRomCurve3` + Blender camera keyframe script.",
+      "tags": [
+        "camera-tracking",
+        "video_read",
+        "cinematography",
+        "threejs"
+      ]
+    },
+    {
+      "id": "g63-47",
+      "category": "Spatial Reasoning: Video / Photo -> 3D Scene",
+      "category_cn": "多模态空间推理：视频 / 照片还原 3D 场景",
+      "title": "Patent Blueprint Diagram -> Interactive 3D Exploded View",
+      "title_cn": "专利黑白线框图 -> 交互式 3D 爆炸视图网页",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "ultra",
+        "engine": "Three.js HTML"
+      },
+      "prompt": "Parse this vintage mechanical patent drawing (numbered parts 1–12), reconstruct each component as clean procedural 3D geometry in Three.js, and include an interactive 'Explode Assembly' slider with numbered leader-line annotations matching the patent.",
+      "tags": [
+        "patent-to-3d",
+        "exploded-view",
+        "threejs",
+        "education"
+      ]
+    },
+    {
+      "id": "g63-48",
+      "category": "Spatial Reasoning: Video / Photo -> 3D Scene",
+      "category_cn": "多模态空间推理：视频 / 照片还原 3D 场景",
+      "title": "Audio Foley Description -> Synchronized 3D Physics Animation",
+      "title_cn": "原生音频节拍理解 -> 同步 3D 机械装置动画",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "mode": "Native Audio + bpy",
+        "engine": "Blender 4.3 bpy"
+      },
+      "prompt": "Listen natively to the attached rhythmic clockwork audio clip, detect exact beat timestamps of ticks, chimes, and gear ratchets, and generate a Blender bpy keyframe script driving an ornate 3D steampunk escapement mechanism synchronized frame-for-frame to the audio.",
+      "tags": [
+        "native-audio",
+        "clockwork",
+        "animation-sync",
+        "blender"
+      ]
+    },
+    {
+      "id": "g63-49",
+      "category": "3D Printing & Functional Mechanical Parts",
+      "category_cn": "3D 打印与实用功能机械件（FDM / SLA）",
+      "title": "Print-in-Place Articulated Cable Chain (Zero Supports)",
+      "title_cn": "免支撑一体打印拖链（Print-in-Place）",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "engine": "OpenSCAD / FDM 0.2mm"
+      },
+      "prompt": "Generate a print-in-place articulated drag cable chain in OpenSCAD with 0.35mm hinge clearance, 45-degree max bend stops, snap-open top cable retaining clips, and 45-degree overhang chamfers so it prints flat on an FDM bed with zero supports.",
+      "tags": [
+        "print-in-place",
+        "fdm",
+        "openscad",
+        "functional-print"
+      ]
+    },
+    {
+      "id": "g63-50",
+      "category": "3D Printing & Functional Mechanical Parts",
+      "category_cn": "3D 打印与实用功能机械件（FDM / SLA）",
+      "title": "Parametric Under-Desk Headphone & USB-Hub Mount",
+      "title_cn": "参数化桌下耳机挂架 + USB 扩展坞一体夹具",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "engine": "CadQuery Python"
+      },
+      "prompt": "Design a heavy-duty parametric under-desk clamp in CadQuery with configurable desk_thickness (18–45mm), printable M10 trapezoidal clamp screw, curved padded-friendly headphone cradle, and side slot sized for a specific USB-C hub.",
+      "tags": [
+        "desk-setup",
+        "clamp",
+        "cadquery",
+        "3d-printing"
+      ]
+    },
+    {
+      "id": "g63-51",
+      "category": "3D Printing & Functional Mechanical Parts",
+      "category_cn": "3D 打印与实用功能机械件（FDM / SLA）",
+      "title": "Parametric Thread & Knurled Cap Watertight Container",
+      "title_cn": "参数化梯形螺纹与滚花防滑盖密封盒",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "engine": "OpenSCAD"
+      },
+      "prompt": "Create a parametric cylindrical travel pill/SD-card capsule in OpenSCAD featuring diamond-knurled exterior grip, 3D-printer-friendly 45-degree trapezoidal screw threads with 0.3mm tolerance offset, and an O-ring groove seat.",
+      "tags": [
+        "screw-threads",
+        "knurling",
+        "openscad",
+        "3d-printing"
+      ]
+    },
+    {
+      "id": "g63-52",
+      "category": "3D Printing & Functional Mechanical Parts",
+      "category_cn": "3D 打印与实用功能机械件（FDM / SLA）",
+      "title": "Voronoi-Perforated Lightweight Ergonomic Mouse Shell",
+      "title_cn": "镂空轻量化人体工学无线鼠标外壳",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "max",
+        "engine": "Blender bpy / CadQuery"
+      },
+      "prompt": "Generate an ultralight 3D-printable gaming mouse top shell with an organic curved ergonomic loft, Voronoi honeycomb weight-reduction cutouts away from primary finger contact zones, and clean internal screw bosses for a standard wireless PCB.",
+      "tags": [
+        "ergonomics",
+        "voronoi",
+        "lightweight",
+        "3d-printing"
+      ]
+    },
+    {
+      "id": "g63-53",
+      "category": "3D Printing & Functional Mechanical Parts",
+      "category_cn": "3D 打印与实用功能机械件（FDM / SLA）",
+      "title": "Parametric Camera Lens Filter Stack & Cap Holder",
+      "title_cn": "参数化相机镜头滤镜收纳盒与卡口盖",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "engine": "CadQuery Python"
+      },
+      "prompt": "Build a CadQuery script generating a compact stackable camera ND-filter organizer parameterized by filter_diameter (52mm, 67mm, 77mm, 82mm) and slot_count, with soft-entry chamfers and quarter-turn bayonet locking lid.",
+      "tags": [
+        "photography",
+        "bayonet-lock",
+        "cadquery",
+        "3d-printing"
+      ]
+    },
+    {
+      "id": "g63-54",
+      "category": "3D Printing & Functional Mechanical Parts",
+      "category_cn": "3D 打印与实用功能机械件（FDM / SLA）",
+      "title": "Self-Watering Geometric Spiral Planter Pot (Vase Mode)",
+      "title_cn": "花瓶模式（Vase Mode）螺旋几何自动吸水花盆",
+      "settings": {
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "engine": "OpenSCAD"
+      },
+      "prompt": "Create a two-part self-watering geometric fluted spiral planter in OpenSCAD optimized for single-wall Vase Mode printing (0.8mm nozzle), including a snap-in lower water reservoir, cotton-wick drainage cone, and side fill spout.",
+      "tags": [
+        "vase-mode",
+        "planter",
+        "home-decor",
+        "openscad"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+name: 🧊 Submit a GPT-6.3 3D Modeling Showcase
+description: Share a high-quality GPT-6.3 Astra 3D prompt, Blender script, Three.js demo, or CAD workflow!
+title: "[3D Showcase] "
+labels: ["showcase", "3d", "enhancement"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - "🧱 Blender Python (bpy) & Render-Loop Agents"
+        - "🌐 Interactive Three.js / WebGL & Shaders"
+        - "⚙️ Parametric CAD (OpenSCAD / CadQuery / STEP)"
+        - "🏗️ Architecture, Interiors & Urban Dioramas"
+        - "🎮 Game Engines (Unity / Godot / Unreal)"
+        - "🔬 Hardware, PCB Enclosures & 3D-to-2D Drawings"
+        - "🎥 Video/Photo Spatial Reasoning -> 3D Scene"
+        - "🎨 Procedural Materials, Geometry Nodes & VFX"
+        - "🖨️ 3D Printing & Functional Mechanical Parts"
+    validations:
+      required: true
+
+  - type: input
+    id: title
+    attributes:
+      label: Case Title
+      placeholder: "e.g., Procedural Cyberpunk Pagoda in Blender bpy with Auto-Render Loop"
+    validations:
+      required: true
+
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Exact GPT-6.3 Prompt
+      placeholder: "Write a self-contained Blender 4.x bpy script that..."
+    validations:
+      required: true
+
+  - type: input
+    id: settings
+    attributes:
+      label: Reasoning Effort & Target Engine
+      placeholder: "e.g., model=gpt-6.3-astra, reasoning_effort=high, mode=Persistent, engine=Blender 4.3"
+    validations:
+      required: false
+
+  - type: textarea
+    id: preview
+    attributes:
+      label: Render Screenshot / Live Demo / Code Link
+      description: Drag and drop your render screenshot, or paste a link to a live Three.js demo / GitHub repo.
+    validations:
+      required: true
+
+  - type: input
+    id: author
+    attributes:
+      label: Author Credit (GitHub / X / Website)
+      placeholder: "e.g., @yourhandle"
+    validations:
+      required: true
